@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "question": "What is the notice period in the NDA signed with Vendor X?",
+      "gold_document_substring": "NDA_Vendor_X",
+      "gold_page": 1,
+      "gold_snippet_substring": "ninety (90) days"
+    },
+    {
+      "question": "How many days of written notice are required to terminate the NDA with Vendor X?",
+      "gold_document_substring": "NDA_Vendor_X",
+      "gold_page": 1,
+      "gold_snippet_substring": "ninety (90) days"
+    },
+    {
+      "question": "What is the aggregate liability cap in the Master Services Agreement with Acme?",
+      "gold_document_substring": "MSA_Acme",
+      "gold_page": 1,
+      "gold_snippet_substring": "one crore"
+    },
+    {
+      "question": "Which rupee amount caps liability under the MSA aside from gross negligence?",
+      "gold_document_substring": "MSA_Acme",
+      "gold_page": 1,
+      "gold_snippet_substring": "INR 1,00,00,000"
+    },
+    {
+      "question": "How much written notice does the company give for a general return-to-office under the remote work policy?",
+      "gold_document_substring": "Remote_Work_Policy",
+      "gold_page": 1,
+      "gold_snippet_substring": "thirty (30) calendar days"
+    },
+    {
+      "question": "In emergencies, what is the shortest RTO notice mentioned in the remote work policy?",
+      "gold_document_substring": "Remote_Work_Policy",
+      "gold_page": 1,
+      "gold_snippet_substring": "seven (7)"
+    },
+    {
+      "question": "Does the MSA reference an NDA with Vendor X?",
+      "gold_document_substring": "MSA_Acme",
+      "gold_page": 2,
+      "gold_snippet_substring": "Vendor X"
+    },
+    {
+      "question": "What jurisdiction governs the Master Services Agreement with Acme?",
+      "gold_document_substring": "MSA_Acme",
+      "gold_page": 1,
+      "gold_snippet_substring": "Gurugram"
+    },
+    {
+      "question": "What security is required on company laptops in the remote work policy?",
+      "gold_document_substring": "Remote_Work_Policy",
+      "gold_page": 1,
+      "gold_snippet_substring": "full-disk encryption"
+    },
+    {
+      "question": "What is the liability cap in the NDA with Vendor X excluding confidentiality breaches?",
+      "gold_document_substring": "NDA_Vendor_X",
+      "gold_page": 1,
+      "gold_snippet_substring": "fifty lakh"
+    }
+  ]
+}

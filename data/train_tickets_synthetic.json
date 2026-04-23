@@ -1,0 +1,4002 @@
+[
+  {
+    "text": "The export to CSV button does nothing when clicked on build 5906.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 1945).",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "ACH transfer for invoice 4269 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "What are your office hours in IST for Jan?",
+    "label": "other"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 6090?",
+    "label": "other"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 3608.",
+    "label": "billing"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 7224?",
+    "label": "other"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 9984 since Mar.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "App crashes on launch after update 2099 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 6674).",
+    "label": "complaint"
+  },
+  {
+    "text": "ACH transfer for invoice 9005 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 4287.",
+    "label": "other"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q9749.",
+    "label": "feature_request"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Jan.",
+    "label": "complaint"
+  },
+  {
+    "text": "My card ending in 7797 was charged 178 twice on Apr.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 6238.",
+    "label": "billing"
+  },
+  {
+    "text": "What are your office hours in IST for Mar?",
+    "label": "other"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 1126.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 4214.",
+    "label": "complaint"
+  },
+  {
+    "text": "It would help to pin saved filters per project 3471.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 2337.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 2480.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 4050.",
+    "label": "complaint"
+  },
+  {
+    "text": "We were billed 164 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 8218?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 2901?",
+    "label": "other"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 6419 since Mar.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 173 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Invoice #5349 shows the wrong tax; I need a corrected PDF for Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q6759.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q7697.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My card ending in 6198 was charged 267 twice on Apr.",
+    "label": "billing"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 1149.",
+    "label": "complaint"
+  },
+  {
+    "text": "Refund not received after cancellation on Feb; subscription id 8752.",
+    "label": "billing"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 7809.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Webhook deliveries stopped around Feb; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 3973.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 98 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 3506.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "App crashes on launch after update 5066 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Webhook deliveries stopped around Apr; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Jan.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 9808?",
+    "label": "other"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "We were billed 151 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "My card ending in 5616 was charged 184 twice on Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 2160?",
+    "label": "other"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 4949?",
+    "label": "other"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 9683.",
+    "label": "complaint"
+  },
+  {
+    "text": "App crashes on launch after update 9548 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 2496 since Feb.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "ACH transfer for invoice 4752 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "App crashes on launch after update 1359 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "What are your office hours in IST for Apr?",
+    "label": "other"
+  },
+  {
+    "text": "Webhook deliveries stopped around Mar; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 74 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 9115.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 5438.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "ACH transfer for invoice 7547 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 8724.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 9791 since Jan.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 272 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 5557.",
+    "label": "billing"
+  },
+  {
+    "text": "App crashes on launch after update 4033 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 5636.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 3141.",
+    "label": "other"
+  },
+  {
+    "text": "Webhook deliveries stopped around Feb; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 9147).",
+    "label": "complaint"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 8365?",
+    "label": "other"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 2943).",
+    "label": "complaint"
+  },
+  {
+    "text": "What are your office hours in IST for Mar?",
+    "label": "other"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 207 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 8531).",
+    "label": "complaint"
+  },
+  {
+    "text": "We were billed 37 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q8311.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 2290.",
+    "label": "billing"
+  },
+  {
+    "text": "My card ending in 6000 was charged 123 twice on Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 149 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Webhook deliveries stopped around Jan; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Invoice #4770 shows the wrong tax; I need a corrected PDF for Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 6194).",
+    "label": "complaint"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 3340.",
+    "label": "other"
+  },
+  {
+    "text": "Invoice #3803 shows the wrong tax; I need a corrected PDF for Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 5088.",
+    "label": "billing"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 1356.",
+    "label": "complaint"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 4814.",
+    "label": "billing"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 7717 since Feb.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 7786?",
+    "label": "other"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 5458.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 8822).",
+    "label": "complaint"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 7919.",
+    "label": "other"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 1860.",
+    "label": "complaint"
+  },
+  {
+    "text": "My card ending in 9201 was charged 268 twice on Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 5097 since Apr.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "It would help to pin saved filters per project 4271.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 9633.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 1110.",
+    "label": "other"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 3939.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 154 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Invoice #7873 shows the wrong tax; I need a corrected PDF for Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "What are your office hours in IST for Mar?",
+    "label": "other"
+  },
+  {
+    "text": "Invoice #9728 shows the wrong tax; I need a corrected PDF for Apr.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Mar; subscription id 5371.",
+    "label": "billing"
+  },
+  {
+    "text": "ACH transfer for invoice 8102 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "We were billed 262 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 6464 since Feb.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "It would help to pin saved filters per project 4950.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 6400).",
+    "label": "complaint"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 1599.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My card ending in 4673 was charged 29 twice on Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 6262.",
+    "label": "complaint"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 7112.",
+    "label": "complaint"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 7274.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 6766?",
+    "label": "other"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 3733?",
+    "label": "other"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 3522.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "My card ending in 7615 was charged 135 twice on Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 2858 since Apr.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Feb?",
+    "label": "other"
+  },
+  {
+    "text": "It would help to pin saved filters per project 4189.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 6152.",
+    "label": "complaint"
+  },
+  {
+    "text": "What are your office hours in IST for Feb?",
+    "label": "other"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 6829.",
+    "label": "complaint"
+  },
+  {
+    "text": "App crashes on launch after update 8486 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "ACH transfer for invoice 2122 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 8054.",
+    "label": "complaint"
+  },
+  {
+    "text": "We were billed 70 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Invoice #1757 shows the wrong tax; I need a corrected PDF for Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 4524.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Webhook deliveries stopped around Feb; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 9788?",
+    "label": "other"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 4995.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Apr?",
+    "label": "other"
+  },
+  {
+    "text": "Webhook deliveries stopped around Mar; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 4196.",
+    "label": "other"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 7116?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 9586.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Webhook deliveries stopped around Mar; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 3385.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 9856.",
+    "label": "billing"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 3858?",
+    "label": "other"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 6435.",
+    "label": "complaint"
+  },
+  {
+    "text": "What are your office hours in IST for Apr?",
+    "label": "other"
+  },
+  {
+    "text": "We were billed 275 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "It would help to pin saved filters per project 9159.",
+    "label": "feature_request"
+  },
+  {
+    "text": "It would help to pin saved filters per project 6848.",
+    "label": "feature_request"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 5210 since Apr.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 5742?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 3017.",
+    "label": "other"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 5526.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "It would help to pin saved filters per project 9331.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Feb?",
+    "label": "other"
+  },
+  {
+    "text": "App crashes on launch after update 9543 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "It would help to pin saved filters per project 9507.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Invoice #1387 shows the wrong tax; I need a corrected PDF for Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "ACH transfer for invoice 6804 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 2323.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Apr?",
+    "label": "other"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 4590.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q5681.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 7167.",
+    "label": "complaint"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 1402?",
+    "label": "other"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 8009.",
+    "label": "other"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 2166 since Feb.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Refund not received after cancellation on Feb; subscription id 2020.",
+    "label": "billing"
+  },
+  {
+    "text": "Webhook deliveries stopped around Mar; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Feb?",
+    "label": "other"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 8538?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 3955.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 3223?",
+    "label": "feature_request"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 93 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 6747?",
+    "label": "other"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 4804 since Apr.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 8802.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 8432 since Mar.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 5728 since Apr.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 7018.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Refund not received after cancellation on Apr; subscription id 5558.",
+    "label": "billing"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 3273?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 5584.",
+    "label": "other"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 8368?",
+    "label": "other"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 5911.",
+    "label": "complaint"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 2735?",
+    "label": "other"
+  },
+  {
+    "text": "My card ending in 1434 was charged 288 twice on Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 7524?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 9116).",
+    "label": "complaint"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 5771.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 8015?",
+    "label": "other"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 29 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "We were billed 178 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Webhook deliveries stopped around Apr; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 3807.",
+    "label": "complaint"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 6881.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 8213.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 6123.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Invoice #2188 shows the wrong tax; I need a corrected PDF for Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 4836.",
+    "label": "other"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 3209.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 8905.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 4389.",
+    "label": "other"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q1717.",
+    "label": "feature_request"
+  },
+  {
+    "text": "ACH transfer for invoice 9308 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 4453.",
+    "label": "feature_request"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 1510 since Jan.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Jan.",
+    "label": "complaint"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 1049.",
+    "label": "complaint"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 3877?",
+    "label": "other"
+  },
+  {
+    "text": "App crashes on launch after update 2076 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 1527.",
+    "label": "complaint"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 2465.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 5059?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Refund not received after cancellation on Feb; subscription id 4258.",
+    "label": "billing"
+  },
+  {
+    "text": "We were billed 88 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 5835.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "We were billed 206 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "App crashes on launch after update 7464 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 9221.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 2350?",
+    "label": "other"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 7887.",
+    "label": "complaint"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 5276?",
+    "label": "other"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 4216.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 4882.",
+    "label": "other"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 5689.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "It would help to pin saved filters per project 3339.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Jan?",
+    "label": "other"
+  },
+  {
+    "text": "We were billed 208 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 4485.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "We were billed 74 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "My card ending in 6344 was charged 160 twice on Apr.",
+    "label": "billing"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 1086.",
+    "label": "feature_request"
+  },
+  {
+    "text": "We were billed 47 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Feb; subscription id 9238.",
+    "label": "billing"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 3754?",
+    "label": "feature_request"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 9254.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 1132 since Jan.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 2562.",
+    "label": "complaint"
+  },
+  {
+    "text": "Refund not received after cancellation on Feb; subscription id 1333.",
+    "label": "billing"
+  },
+  {
+    "text": "What are your office hours in IST for Mar?",
+    "label": "other"
+  },
+  {
+    "text": "Invoice #3085 shows the wrong tax; I need a corrected PDF for Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "ACH transfer for invoice 3547 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "What are your office hours in IST for Jan?",
+    "label": "other"
+  },
+  {
+    "text": "Webhook deliveries stopped around Apr; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 1920?",
+    "label": "feature_request"
+  },
+  {
+    "text": "App crashes on launch after update 6374 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 9447?",
+    "label": "other"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 8933 since Mar.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 1138?",
+    "label": "other"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 8606 since Mar.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "It would help to pin saved filters per project 6752.",
+    "label": "feature_request"
+  },
+  {
+    "text": "What are your office hours in IST for Mar?",
+    "label": "other"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 5065?",
+    "label": "other"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 7132.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 6992?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 2679.",
+    "label": "billing"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Jan.",
+    "label": "complaint"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 1613.",
+    "label": "complaint"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 179 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Jan.",
+    "label": "complaint"
+  },
+  {
+    "text": "Webhook deliveries stopped around Feb; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Jan?",
+    "label": "other"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 5922?",
+    "label": "other"
+  },
+  {
+    "text": "We were billed 217 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Webhook deliveries stopped around Jan; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "What are your office hours in IST for Jan?",
+    "label": "other"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q8205.",
+    "label": "feature_request"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "My card ending in 8579 was charged 47 twice on Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Apr; subscription id 5345.",
+    "label": "billing"
+  },
+  {
+    "text": "Webhook deliveries stopped around Mar; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 7765).",
+    "label": "complaint"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 8601.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 9351).",
+    "label": "complaint"
+  },
+  {
+    "text": "My card ending in 2983 was charged 186 twice on Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "Invoice #3167 shows the wrong tax; I need a corrected PDF for Apr.",
+    "label": "billing"
+  },
+  {
+    "text": "App crashes on launch after update 6280 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 8491?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 8529.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Invoice #1188 shows the wrong tax; I need a corrected PDF for Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Apr; subscription id 9179.",
+    "label": "billing"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 1986.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Apr?",
+    "label": "other"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Jan.",
+    "label": "complaint"
+  },
+  {
+    "text": "App crashes on launch after update 4559 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q6940.",
+    "label": "feature_request"
+  },
+  {
+    "text": "ACH transfer for invoice 8814 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 4986.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 5740.",
+    "label": "other"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 81 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 4350.",
+    "label": "complaint"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 7566?",
+    "label": "other"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 4365.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 9954?",
+    "label": "other"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 4656?",
+    "label": "other"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 4082.",
+    "label": "complaint"
+  },
+  {
+    "text": "My card ending in 8651 was charged 59 twice on Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 9123?",
+    "label": "other"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 23 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 2674).",
+    "label": "complaint"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 5634.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 9525).",
+    "label": "complaint"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "What are your office hours in IST for Feb?",
+    "label": "other"
+  },
+  {
+    "text": "We were billed 18 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 234 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 8178.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 2680?",
+    "label": "feature_request"
+  },
+  {
+    "text": "My card ending in 8657 was charged 282 twice on Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Mar; subscription id 1128.",
+    "label": "billing"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q1125.",
+    "label": "feature_request"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Jan.",
+    "label": "complaint"
+  },
+  {
+    "text": "We were billed 195 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "We were billed 63 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 6325 since Feb.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 5842?",
+    "label": "other"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 9482.",
+    "label": "feature_request"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 67 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 3458?",
+    "label": "other"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 5128.",
+    "label": "feature_request"
+  },
+  {
+    "text": "We were billed 202 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Invoice #8260 shows the wrong tax; I need a corrected PDF for Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Jan?",
+    "label": "other"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 7038.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 3538.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Webhook deliveries stopped around Jan; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 6133?",
+    "label": "other"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 6869?",
+    "label": "other"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q1854.",
+    "label": "feature_request"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "What are your office hours in IST for Apr?",
+    "label": "other"
+  },
+  {
+    "text": "App crashes on launch after update 5542 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 9335?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 2956.",
+    "label": "other"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 5979?",
+    "label": "other"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 2838.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 8389?",
+    "label": "other"
+  },
+  {
+    "text": "Invoice #8244 shows the wrong tax; I need a corrected PDF for Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 5945?",
+    "label": "other"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 1771.",
+    "label": "billing"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 2046?",
+    "label": "other"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 5480.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 3174?",
+    "label": "other"
+  },
+  {
+    "text": "What are your office hours in IST for Mar?",
+    "label": "other"
+  },
+  {
+    "text": "What are your office hours in IST for Feb?",
+    "label": "other"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 9 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 8612?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 7256.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 7334?",
+    "label": "feature_request"
+  },
+  {
+    "text": "App crashes on launch after update 2494 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Mar?",
+    "label": "other"
+  },
+  {
+    "text": "Refund not received after cancellation on Mar; subscription id 7537.",
+    "label": "billing"
+  },
+  {
+    "text": "Webhook deliveries stopped around Jan; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 4159).",
+    "label": "complaint"
+  },
+  {
+    "text": "Webhook deliveries stopped around Feb; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Apr?",
+    "label": "other"
+  },
+  {
+    "text": "It would help to pin saved filters per project 8957.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 6781.",
+    "label": "feature_request"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Jan.",
+    "label": "complaint"
+  },
+  {
+    "text": "Invoice #1653 shows the wrong tax; I need a corrected PDF for Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 8973.",
+    "label": "other"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 3444.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 9954.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 1273?",
+    "label": "other"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 7364?",
+    "label": "other"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 245 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Feb?",
+    "label": "other"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q3147.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 8729.",
+    "label": "other"
+  },
+  {
+    "text": "Invoice #7991 shows the wrong tax; I need a corrected PDF for Apr.",
+    "label": "billing"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Apr?",
+    "label": "other"
+  },
+  {
+    "text": "It would help to pin saved filters per project 9488.",
+    "label": "feature_request"
+  },
+  {
+    "text": "ACH transfer for invoice 3662 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 8849.",
+    "label": "complaint"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 6873 since Mar.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q6082.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 4742?",
+    "label": "other"
+  },
+  {
+    "text": "Refund not received after cancellation on Feb; subscription id 2790.",
+    "label": "billing"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q2288.",
+    "label": "feature_request"
+  },
+  {
+    "text": "ACH transfer for invoice 4582 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Webhook deliveries stopped around Apr; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 6952.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 7092.",
+    "label": "other"
+  },
+  {
+    "text": "My card ending in 2674 was charged 203 twice on Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 7439.",
+    "label": "complaint"
+  },
+  {
+    "text": "Webhook deliveries stopped around Mar; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 194 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q9991.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My card ending in 3143 was charged 91 twice on Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "What are your office hours in IST for Feb?",
+    "label": "other"
+  },
+  {
+    "text": "It would help to pin saved filters per project 2929.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 8109.",
+    "label": "complaint"
+  },
+  {
+    "text": "ACH transfer for invoice 3426 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 257 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 1530?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q5743.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 9133?",
+    "label": "other"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q3697.",
+    "label": "feature_request"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 295 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Jan.",
+    "label": "complaint"
+  },
+  {
+    "text": "Invoice #1949 shows the wrong tax; I need a corrected PDF for Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 205 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 7815.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 8066.",
+    "label": "billing"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 4968.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 2330?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 7073.",
+    "label": "complaint"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 5843.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 9742.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 9044?",
+    "label": "other"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 9843.",
+    "label": "complaint"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 7841).",
+    "label": "complaint"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 9700).",
+    "label": "complaint"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 5352.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "My card ending in 7043 was charged 67 twice on Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q3762.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My card ending in 4150 was charged 32 twice on Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 2284.",
+    "label": "complaint"
+  },
+  {
+    "text": "It would help to pin saved filters per project 5609.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 6770).",
+    "label": "complaint"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 5397.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 5415.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 7818 since Feb.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q6727.",
+    "label": "feature_request"
+  },
+  {
+    "text": "We were billed 67 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Mar?",
+    "label": "other"
+  },
+  {
+    "text": "Invoice #4335 shows the wrong tax; I need a corrected PDF for Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 5911?",
+    "label": "other"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 4705?",
+    "label": "other"
+  },
+  {
+    "text": "My card ending in 7572 was charged 42 twice on Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 2070.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Invoice #4733 shows the wrong tax; I need a corrected PDF for Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Mar; subscription id 8119.",
+    "label": "billing"
+  },
+  {
+    "text": "ACH transfer for invoice 5040 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 9437?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q7012.",
+    "label": "feature_request"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 96 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 3734?",
+    "label": "other"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "We were billed 131 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "ACH transfer for invoice 2291 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "App crashes on launch after update 1715 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 9431.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q2684.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Webhook deliveries stopped around Mar; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 7590.",
+    "label": "complaint"
+  },
+  {
+    "text": "Webhook deliveries stopped around Apr; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Feb?",
+    "label": "other"
+  },
+  {
+    "text": "ACH transfer for invoice 8939 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 4120).",
+    "label": "complaint"
+  },
+  {
+    "text": "Invoice #1936 shows the wrong tax; I need a corrected PDF for Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 9129.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 2713.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Feb?",
+    "label": "other"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 6488?",
+    "label": "other"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 6555.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q9914.",
+    "label": "feature_request"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 7105.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 4241.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 3245).",
+    "label": "complaint"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 4475.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Apr?",
+    "label": "other"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 4145?",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "It would help to pin saved filters per project 2816.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 4909?",
+    "label": "other"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 5582).",
+    "label": "complaint"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 1274).",
+    "label": "complaint"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 5697.",
+    "label": "complaint"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 8342.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 8798).",
+    "label": "complaint"
+  },
+  {
+    "text": "Refund not received after cancellation on Feb; subscription id 7211.",
+    "label": "billing"
+  },
+  {
+    "text": "What are your office hours in IST for Jan?",
+    "label": "other"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 1693?",
+    "label": "feature_request"
+  },
+  {
+    "text": "It would help to pin saved filters per project 5382.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 1944).",
+    "label": "complaint"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 2874.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Mar?",
+    "label": "other"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Mar?",
+    "label": "other"
+  },
+  {
+    "text": "Invoice #7745 shows the wrong tax; I need a corrected PDF for Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 1797).",
+    "label": "complaint"
+  },
+  {
+    "text": "It would help to pin saved filters per project 6236.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q5476.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 2017.",
+    "label": "complaint"
+  },
+  {
+    "text": "App crashes on launch after update 4475 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "It would help to pin saved filters per project 6295.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 4068.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 1266?",
+    "label": "other"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 4263.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 3868.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 2902.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 3509.",
+    "label": "complaint"
+  },
+  {
+    "text": "What are your office hours in IST for Apr?",
+    "label": "other"
+  },
+  {
+    "text": "What are your office hours in IST for Mar?",
+    "label": "other"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q6121.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 9824.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 5379).",
+    "label": "complaint"
+  },
+  {
+    "text": "ACH transfer for invoice 8433 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 229 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Refund not received after cancellation on Apr; subscription id 2193.",
+    "label": "billing"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 2816?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q9882.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 1040.",
+    "label": "other"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 4070.",
+    "label": "complaint"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 9589.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 2996?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 9369?",
+    "label": "other"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 4073.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q9725.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q6055.",
+    "label": "feature_request"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 7246 since Apr.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "We were billed 198 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 9499?",
+    "label": "other"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 9612.",
+    "label": "feature_request"
+  },
+  {
+    "text": "We were billed 242 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "It would help to pin saved filters per project 8033.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My card ending in 1406 was charged 179 twice on Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 8734).",
+    "label": "complaint"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 4960.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 5693?",
+    "label": "other"
+  },
+  {
+    "text": "It would help to pin saved filters per project 2657.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 1939?",
+    "label": "feature_request"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 4122 since Feb.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 6549.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 88 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 1440.",
+    "label": "other"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 4150.",
+    "label": "complaint"
+  },
+  {
+    "text": "We were billed 80 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 5944).",
+    "label": "complaint"
+  },
+  {
+    "text": "Webhook deliveries stopped around Apr; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 9897.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q7041.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Jan?",
+    "label": "other"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 2868.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Apr?",
+    "label": "other"
+  },
+  {
+    "text": "ACH transfer for invoice 4114 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Mar; subscription id 2129.",
+    "label": "billing"
+  },
+  {
+    "text": "App crashes on launch after update 8753 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 8183?",
+    "label": "other"
+  },
+  {
+    "text": "It would help to pin saved filters per project 2335.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 3546.",
+    "label": "other"
+  },
+  {
+    "text": "My card ending in 1090 was charged 226 twice on Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "It would help to pin saved filters per project 7981.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 2867.",
+    "label": "other"
+  },
+  {
+    "text": "What are your office hours in IST for Mar?",
+    "label": "other"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 8951?",
+    "label": "other"
+  },
+  {
+    "text": "My card ending in 1958 was charged 169 twice on Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 6900.",
+    "label": "other"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 7126?",
+    "label": "feature_request"
+  },
+  {
+    "text": "App crashes on launch after update 4457 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 266 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Feb?",
+    "label": "other"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 8155.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q3068.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 9446.",
+    "label": "complaint"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 4580?",
+    "label": "other"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 274 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 5136 since Apr.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "It would help to pin saved filters per project 9094.",
+    "label": "feature_request"
+  },
+  {
+    "text": "What are your office hours in IST for Apr?",
+    "label": "other"
+  },
+  {
+    "text": "Refund not received after cancellation on Mar; subscription id 9565.",
+    "label": "billing"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 3262.",
+    "label": "complaint"
+  },
+  {
+    "text": "ACH transfer for invoice 3184 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 1990.",
+    "label": "other"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Jan?",
+    "label": "other"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 6091.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "App crashes on launch after update 6582 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 197 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q2695.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Webhook deliveries stopped around Apr; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "My card ending in 6947 was charged 131 twice on Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Feb?",
+    "label": "other"
+  },
+  {
+    "text": "What are your office hours in IST for Jan?",
+    "label": "other"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 9692.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 7730.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Webhook deliveries stopped around Apr; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "ACH transfer for invoice 4571 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "App crashes on launch after update 4705 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 6131.",
+    "label": "other"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 5067?",
+    "label": "other"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 6411.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q1269.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 2374?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 3579?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 9280?",
+    "label": "other"
+  },
+  {
+    "text": "We were billed 122 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "It would help to pin saved filters per project 2502.",
+    "label": "feature_request"
+  },
+  {
+    "text": "We were billed 104 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 8692.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 5285.",
+    "label": "complaint"
+  },
+  {
+    "text": "App crashes on launch after update 4954 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 4232.",
+    "label": "other"
+  },
+  {
+    "text": "ACH transfer for invoice 2753 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 1535.",
+    "label": "other"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 6003?",
+    "label": "other"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 7035.",
+    "label": "complaint"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 1681.",
+    "label": "other"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 2234?",
+    "label": "feature_request"
+  },
+  {
+    "text": "We were billed 56 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Webhook deliveries stopped around Jan; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "My card ending in 6539 was charged 292 twice on Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Apr; subscription id 8777.",
+    "label": "billing"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 9395.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 3981?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q3308.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 1502?",
+    "label": "feature_request"
+  },
+  {
+    "text": "What are your office hours in IST for Jan?",
+    "label": "other"
+  },
+  {
+    "text": "We were billed 68 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "What are your office hours in IST for Mar?",
+    "label": "other"
+  },
+  {
+    "text": "Webhook deliveries stopped around Apr; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 9903.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 5516.",
+    "label": "complaint"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 4292.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 5653?",
+    "label": "feature_request"
+  },
+  {
+    "text": "It would help to pin saved filters per project 3878.",
+    "label": "feature_request"
+  },
+  {
+    "text": "ACH transfer for invoice 4978 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 1166.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Jan.",
+    "label": "complaint"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 9361.",
+    "label": "complaint"
+  },
+  {
+    "text": "ACH transfer for invoice 5061 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "My card ending in 8206 was charged 155 twice on Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "It would help to pin saved filters per project 8404.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "We were billed 203 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 149 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 2934?",
+    "label": "other"
+  },
+  {
+    "text": "It would help to pin saved filters per project 5193.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 7223.",
+    "label": "complaint"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 9508.",
+    "label": "complaint"
+  },
+  {
+    "text": "App crashes on launch after update 9807 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "My card ending in 7054 was charged 89 twice on Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q2215.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 7745?",
+    "label": "other"
+  },
+  {
+    "text": "ACH transfer for invoice 3503 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "ACH transfer for invoice 6507 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 5583.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 9609).",
+    "label": "complaint"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 1158.",
+    "label": "billing"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 6296 since Jan.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Apr?",
+    "label": "other"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 2344).",
+    "label": "complaint"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "ACH transfer for invoice 7304 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "My card ending in 7570 was charged 93 twice on Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Jan?",
+    "label": "other"
+  },
+  {
+    "text": "Invoice #9890 shows the wrong tax; I need a corrected PDF for Apr.",
+    "label": "billing"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 8690.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 267 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "What are your office hours in IST for Mar?",
+    "label": "other"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "Webhook deliveries stopped around Mar; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "It would help to pin saved filters per project 2208.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Webhook deliveries stopped around Feb; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 8692.",
+    "label": "complaint"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 7353.",
+    "label": "complaint"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 8532.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My card ending in 5892 was charged 223 twice on Apr.",
+    "label": "billing"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 9808?",
+    "label": "other"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 6267.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 7022.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "ACH transfer for invoice 8787 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 2922).",
+    "label": "complaint"
+  },
+  {
+    "text": "My card ending in 1685 was charged 195 twice on Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 7690 since Mar.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 4362.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "ACH transfer for invoice 7912 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 9281?",
+    "label": "other"
+  },
+  {
+    "text": "Webhook deliveries stopped around Feb; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 4792?",
+    "label": "other"
+  },
+  {
+    "text": "Invoice #2584 shows the wrong tax; I need a corrected PDF for Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 2548?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 2911.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 4984.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "My card ending in 5915 was charged 170 twice on Apr.",
+    "label": "billing"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Jan.",
+    "label": "complaint"
+  },
+  {
+    "text": "Invoice #9818 shows the wrong tax; I need a corrected PDF for Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 6977 since Feb.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 3001.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 2229.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "ACH transfer for invoice 4111 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 8381.",
+    "label": "complaint"
+  },
+  {
+    "text": "ACH transfer for invoice 4848 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 9967.",
+    "label": "other"
+  },
+  {
+    "text": "Invoice #8239 shows the wrong tax; I need a corrected PDF for Apr.",
+    "label": "billing"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 9646?",
+    "label": "other"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 4791).",
+    "label": "complaint"
+  },
+  {
+    "text": "App crashes on launch after update 9751 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Mar?",
+    "label": "other"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 6188.",
+    "label": "complaint"
+  },
+  {
+    "text": "Invoice #1508 shows the wrong tax; I need a corrected PDF for Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "We were billed 41 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 8121.",
+    "label": "other"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q3972.",
+    "label": "feature_request"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 223 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 7688.",
+    "label": "complaint"
+  },
+  {
+    "text": "Invoice #5012 shows the wrong tax; I need a corrected PDF for Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 4939).",
+    "label": "complaint"
+  },
+  {
+    "text": "My card ending in 8144 was charged 275 twice on Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "App crashes on launch after update 8994 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "Webhook deliveries stopped around Mar; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 2527 since Apr.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Jan.",
+    "label": "complaint"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 2584.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 5786.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 6304.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Apr?",
+    "label": "other"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q8912.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 4978.",
+    "label": "complaint"
+  },
+  {
+    "text": "What are your office hours in IST for Mar?",
+    "label": "other"
+  },
+  {
+    "text": "Webhook deliveries stopped around Feb; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 8822.",
+    "label": "complaint"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 7878.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 2758.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 1672?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 9882.",
+    "label": "complaint"
+  },
+  {
+    "text": "What are your office hours in IST for Jan?",
+    "label": "other"
+  },
+  {
+    "text": "ACH transfer for invoice 5700 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 9837.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Webhook deliveries stopped around Feb; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Webhook deliveries stopped around Mar; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "We were billed 150 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 1762).",
+    "label": "complaint"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Feb?",
+    "label": "other"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 6927.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 6553 since Apr.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "ACH transfer for invoice 8956 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 7580.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "What are your office hours in IST for Apr?",
+    "label": "other"
+  },
+  {
+    "text": "We were billed 130 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 5933?",
+    "label": "other"
+  },
+  {
+    "text": "What are your office hours in IST for Apr?",
+    "label": "other"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 8035?",
+    "label": "other"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Jan?",
+    "label": "other"
+  },
+  {
+    "text": "What are your office hours in IST for Feb?",
+    "label": "other"
+  },
+  {
+    "text": "My card ending in 8953 was charged 285 twice on Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "App crashes on launch after update 9221 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Invoice #6355 shows the wrong tax; I need a corrected PDF for Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 6269.",
+    "label": "complaint"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 7866.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 7895?",
+    "label": "other"
+  },
+  {
+    "text": "App crashes on launch after update 6511 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 2560?",
+    "label": "other"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 2559?",
+    "label": "other"
+  },
+  {
+    "text": "My card ending in 2824 was charged 149 twice on Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "It would help to pin saved filters per project 1461.",
+    "label": "feature_request"
+  },
+  {
+    "text": "It would help to pin saved filters per project 2259.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My card ending in 4432 was charged 45 twice on Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Mar?",
+    "label": "other"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 9199.",
+    "label": "other"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 9377.",
+    "label": "other"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 9680?",
+    "label": "other"
+  },
+  {
+    "text": "We were billed 89 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 6780?",
+    "label": "feature_request"
+  },
+  {
+    "text": "ACH transfer for invoice 1823 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "App crashes on launch after update 6661 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q7044.",
+    "label": "feature_request"
+  },
+  {
+    "text": "It would help to pin saved filters per project 6908.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Refund not received after cancellation on Mar; subscription id 1420.",
+    "label": "billing"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 46 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My card ending in 4262 was charged 21 twice on Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 1981?",
+    "label": "feature_request"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 198 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 6383.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 7244).",
+    "label": "complaint"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "We were billed 80 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "What are your office hours in IST for Feb?",
+    "label": "other"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 5508.",
+    "label": "complaint"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 3240.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Jan.",
+    "label": "complaint"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 3573 since Feb.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "My card ending in 6363 was charged 241 twice on Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 1444.",
+    "label": "billing"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 2801.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 2667?",
+    "label": "other"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 9006?",
+    "label": "other"
+  },
+  {
+    "text": "It would help to pin saved filters per project 9163.",
+    "label": "feature_request"
+  },
+  {
+    "text": "What are your office hours in IST for Apr?",
+    "label": "other"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 6347).",
+    "label": "complaint"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 2163.",
+    "label": "billing"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 8471.",
+    "label": "complaint"
+  },
+  {
+    "text": "What are your office hours in IST for Apr?",
+    "label": "other"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 71 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 5375 since Feb.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "App crashes on launch after update 5720 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 5833).",
+    "label": "complaint"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 8679.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Refund not received after cancellation on Mar; subscription id 9004.",
+    "label": "billing"
+  },
+  {
+    "text": "We were billed 205 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Single sign-on loops forever after selecting org 7232.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 1741.",
+    "label": "feature_request"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 5455?",
+    "label": "other"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 1424?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 8361.",
+    "label": "feature_request"
+  },
+  {
+    "text": "What are your office hours in IST for Jan?",
+    "label": "other"
+  },
+  {
+    "text": "ACH transfer for invoice 2160 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 8935 since Mar.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 1202).",
+    "label": "complaint"
+  },
+  {
+    "text": "What are your office hours in IST for Feb?",
+    "label": "other"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Mar?",
+    "label": "other"
+  },
+  {
+    "text": "Webhook deliveries stopped around Feb; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "App crashes on launch after update 6061 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Invoice #4456 shows the wrong tax; I need a corrected PDF for Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "ACH transfer for invoice 9837 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "App crashes on launch after update 7684 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 1430 since Mar.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Webhook deliveries stopped around Feb; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "It would help to pin saved filters per project 1605.",
+    "label": "feature_request"
+  },
+  {
+    "text": "It would help to pin saved filters per project 4342.",
+    "label": "feature_request"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 4868 since Mar.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 163 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Apr?",
+    "label": "other"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 6067?",
+    "label": "feature_request"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 250 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 7897 since Jan.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "What are your office hours in IST for Feb?",
+    "label": "other"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 4470?",
+    "label": "other"
+  },
+  {
+    "text": "ACH transfer for invoice 3664 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 7524.",
+    "label": "other"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 42 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 5961?",
+    "label": "other"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 9348.",
+    "label": "other"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Apr?",
+    "label": "other"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 7077.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 6980?",
+    "label": "other"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 3662.",
+    "label": "complaint"
+  },
+  {
+    "text": "Webhook deliveries stopped around Mar; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "It would help to pin saved filters per project 8138.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My card ending in 6279 was charged 235 twice on Apr.",
+    "label": "billing"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 6761 since Jan.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 9019.",
+    "label": "other"
+  },
+  {
+    "text": "ACH transfer for invoice 5351 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Apr; subscription id 8749.",
+    "label": "billing"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q6493.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 8428.",
+    "label": "other"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 212 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q3185.",
+    "label": "feature_request"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 4846 since Mar.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 6372).",
+    "label": "complaint"
+  },
+  {
+    "text": "App crashes on launch after update 1977 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 9899.",
+    "label": "complaint"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 6804.",
+    "label": "complaint"
+  },
+  {
+    "text": "My card ending in 9669 was charged 292 twice on Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 8611.",
+    "label": "billing"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 177 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "App crashes on launch after update 3434 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "App crashes on launch after update 8483 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Invoice #3683 shows the wrong tax; I need a corrected PDF for Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "Webhook deliveries stopped around Jan; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 9850 since Mar.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Invoice #1441 shows the wrong tax; I need a corrected PDF for Apr.",
+    "label": "billing"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 87 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 1056.",
+    "label": "complaint"
+  },
+  {
+    "text": "App crashes on launch after update 1842 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "My card ending in 7543 was charged 121 twice on Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 6850.",
+    "label": "feature_request"
+  },
+  {
+    "text": "It would help to pin saved filters per project 8432.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Mar.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 5919?",
+    "label": "other"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 2215.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 5067?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Refund not received after cancellation on Mar; subscription id 4595.",
+    "label": "billing"
+  },
+  {
+    "text": "Invoice #9835 shows the wrong tax; I need a corrected PDF for Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 8170?",
+    "label": "feature_request"
+  },
+  {
+    "text": "We were billed 174 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "My card ending in 2889 was charged 100 twice on Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "Webhook deliveries stopped around Jan; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "What are your office hours in IST for Jan?",
+    "label": "other"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 7370?",
+    "label": "other"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Apr?",
+    "label": "other"
+  },
+  {
+    "text": "ACH transfer for invoice 6718 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Invoice #9821 shows the wrong tax; I need a corrected PDF for Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 7547.",
+    "label": "other"
+  },
+  {
+    "text": "It would help to pin saved filters per project 7108.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 6185.",
+    "label": "other"
+  },
+  {
+    "text": "Invoice #1993 shows the wrong tax; I need a corrected PDF for Apr.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Apr; subscription id 8573.",
+    "label": "billing"
+  },
+  {
+    "text": "Invoice #7209 shows the wrong tax; I need a corrected PDF for Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Apr?",
+    "label": "other"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 7561.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Jan.",
+    "label": "complaint"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 144 users.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Invoice #1651 shows the wrong tax; I need a corrected PDF for Jan.",
+    "label": "billing"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "This is unacceptable — support has ignored my case since Jan.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 4817.",
+    "label": "other"
+  },
+  {
+    "text": "App crashes on launch after update 8398 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q5475.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 3692.",
+    "label": "other"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 8921 since Apr.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "We were billed 162 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 1745 since Jan.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Very disappointed with billing accuracy for invoice 4977.",
+    "label": "complaint"
+  },
+  {
+    "text": "What are your office hours in IST for Mar?",
+    "label": "other"
+  },
+  {
+    "text": "We were billed 229 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 5333.",
+    "label": "billing"
+  },
+  {
+    "text": "ACH transfer for invoice 7548 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "We were billed 56 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Mar?",
+    "label": "other"
+  },
+  {
+    "text": "Please forward this message to your legal team regarding 2211.",
+    "label": "other"
+  },
+  {
+    "text": "ACH transfer for invoice 1722 failed; bank shows debit but portal unpaid.",
+    "label": "billing"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 6968.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Invoice #8179 shows the wrong tax; I need a corrected PDF for Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 2317.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 9238.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Apr.",
+    "label": "complaint"
+  },
+  {
+    "text": "It would help to pin saved filters per project 5961.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 9624.",
+    "label": "feature_request"
+  },
+  {
+    "text": "What are your office hours in IST for Apr?",
+    "label": "other"
+  },
+  {
+    "text": "It would help to pin saved filters per project 4612.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Invoice #3266 shows the wrong tax; I need a corrected PDF for Apr.",
+    "label": "billing"
+  },
+  {
+    "text": "We were billed 102 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Where can I download the brand guidelines PDF revision 8801?",
+    "label": "other"
+  },
+  {
+    "text": "App crashes on launch after update 2442 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "App crashes on launch after update 6314 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 7698.",
+    "label": "complaint"
+  },
+  {
+    "text": "My card ending in 9645 was charged 117 twice on Apr.",
+    "label": "billing"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q7955.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add dark mode to the analytics dashboard for Q7062.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Webhook deliveries stopped around Mar; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Webhook deliveries stopped around Apr; retries show timeout.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 7179.",
+    "label": "complaint"
+  },
+  {
+    "text": "We were billed 76 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "Invoice #4585 shows the wrong tax; I need a corrected PDF for Feb.",
+    "label": "billing"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 7511.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Mar?",
+    "label": "other"
+  },
+  {
+    "text": "What are your office hours in IST for Jan?",
+    "label": "other"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 6169.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Invoice #2743 shows the wrong tax; I need a corrected PDF for Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 1841).",
+    "label": "complaint"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 4621.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm extremely frustrated; outage cost us revenue on Feb.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 7636?",
+    "label": "other"
+  },
+  {
+    "text": "App crashes on launch after update 4945 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your agent promised a fix in 24h and nothing happened (ticket 8546).",
+    "label": "complaint"
+  },
+  {
+    "text": "Can I get a copy of your SOC2 report for vendor review 2392?",
+    "label": "other"
+  },
+  {
+    "text": "Invoice #4841 shows the wrong tax; I need a corrected PDF for Mar.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Jan; subscription id 2638.",
+    "label": "billing"
+  },
+  {
+    "text": "Refund not received after cancellation on Mar; subscription id 6378.",
+    "label": "billing"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Feb?",
+    "label": "other"
+  },
+  {
+    "text": "App crashes on launch after update 8242 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "It would help to pin saved filters per project 5668.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The export to CSV button does nothing when clicked on build 3588.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can you expose audit logs via GraphQL for tenant 7171?",
+    "label": "feature_request"
+  },
+  {
+    "text": "API endpoint /v1/reports returns 500 for tenant 4937 since Apr.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Terrible experience onboarding; docs were wrong for 7225.",
+    "label": "complaint"
+  },
+  {
+    "text": "Do you offer on-site training workshops in Jan?",
+    "label": "other"
+  },
+  {
+    "text": "App crashes on launch after update 5347 on Windows 11.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Requesting SAML attribute mapping for role 3828.",
+    "label": "feature_request"
+  },
+  {
+    "text": "We were billed 269 but our plan should be the starter tier.",
+    "label": "billing"
+  },
+  {
+    "text": "We need bulk invite by CSV for more than 139 users.",
+    "label": "feature_request"
+  }
+]
