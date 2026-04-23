@@ -12,7 +12,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-### Optional: OpenAI (RAG generation)
+### OpenAI (RAG generation)
 
 For neural generation instead of extractive answers, set:
 
@@ -74,7 +74,3 @@ pytest tests/test_classifier_latency.py -v
 | `data/eval_qa.json` | 10 manual Q–A pairs for RAG eval |
 | `data/eval_tickets_verified.json` | Export via `python scripts/export_eval_json.py` (same rows as `classifier/verified_eval_data.py`) |
 | `data/train_tickets_synthetic.json` | 1,000 synthetic training examples (programmatic templates; see `ANSWERS.md`) |
-
-## Optional Section 5 (Loom)
-
-Not recorded here. After you run `python -m rag.demo_query`, `python -m rag.evaluate`, and a refusal example, add your Loom link in this section of the README.
