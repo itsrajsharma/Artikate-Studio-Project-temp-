@@ -34,6 +34,8 @@ python scripts/build_classifier.py
 
 `build_classifier.py` fine-tunes DistilBERT on synthetic training JSON and saves `models/distilbert-tickets/` (first run may take several minutes on CPU).
 
+The first RAG query builds `.rag_cache/` at the repository root (FAISS + metadata); it is gitignored.
+
 ## Run Section 2 (RAG)
 
 ```bash
